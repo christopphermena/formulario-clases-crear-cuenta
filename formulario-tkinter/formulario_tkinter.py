@@ -75,7 +75,7 @@ def crear_formulario():
         
         objetoCuenta = Cuenta(username_entry, password_entry, nombre_entry, 
                               apellido_entry, rut_entry, telefono_entry, email_entry, 
-                              recibe_promociones, acepta_terminos)
+                              recibe_promociones, acepta_terminos, estado)
         
         registro_ok, datos = objetoCuenta.RegistrarCuenta()
         
